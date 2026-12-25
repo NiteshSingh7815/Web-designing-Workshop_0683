@@ -43,7 +43,7 @@ body {
 .nav-actions a:hover {
     color: #d4d2d2;
 }
-
+ 
 .nav-actions {
     display: flex;
     align-items: center;
